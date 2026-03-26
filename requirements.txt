@@ -1,0 +1,5 @@
+streamlit==1.42.0
+google-ads==29.2.0
+python-dotenv==1.0.1
+pandas==2.2.3
+streamlit-autorefresh==1.0.1
